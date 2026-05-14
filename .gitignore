@@ -1,0 +1,39 @@
+# Datasets
+DEMAND_48k/
+NoiseX-92/
+RIRS_NOISES/
+Real_Data_Processed/
+basebend_real_noise/
+high_res_wham/
+sim_final/
+sim_final2/
+
+# Results
+cma_results/
+cma_results_short/
+plots_comparison/
+exp/
+
+# Logs
+*.out
+*.err
+audio_data_generator_SIG/*.out
+audio_data_generator_SIG/*.err
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

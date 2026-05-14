@@ -1,0 +1,16 @@
+name: audio_data_generator
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - numpy
+    - scipy
+    - soundfile
+    - librosa
+    - PyYAML
+    - tqdm
+    - pedalboard
+    - huggingface_hub
